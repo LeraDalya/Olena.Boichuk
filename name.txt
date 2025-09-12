@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Бойчук Альона
+=======
+Бойчук Олена
+>>>>>>> 31f4aa7 (Added personal info and course files)

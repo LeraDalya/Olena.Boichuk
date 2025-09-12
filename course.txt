@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Java Programming with GIT
+=======
+Java Programming
+>>>>>>> 31f4aa7 (Added personal info and course files)

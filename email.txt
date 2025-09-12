@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 alyona.boychuk@gmail.com
+=======
+olena.boychuk@com
+>>>>>>> 31f4aa7 (Added personal info and course files)
